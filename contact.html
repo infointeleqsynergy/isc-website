@@ -12,12 +12,13 @@
 <meta property="og:site_name" content="Inteleq Synergy Consulting">
 <meta property="og:title" content="Contact | Inteleq Synergy Consulting">
 <meta property="og:description" content="Contact Inteleq Synergy Consulting. Send an enquiry through the form or email info@inteleqsynergy.com.">
-<meta property="og:url" content="https://infointeleqsynergy.github.io/isc-website/contact.html">
-<meta property="og:image" content="https://infointeleqsynergy.github.io/isc-website/assets/og-image.png">
+<meta property="og:url" content="https://inteleqsynergy.com/contact.html">
+<meta property="og:image" content="https://inteleqsynergy.com/assets/og-image.png">
 <meta property="og:image:alt" content="Inteleq Synergy Consulting logo. Integrating Intelligence. Empowering Excellence.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1e3a5f">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
 <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
 </head>
@@ -26,32 +27,31 @@
 <div hx-get="partials/nav.html" hx-trigger="load" hx-swap="outerHTML"></div>
 
 <main>
-  <section class="hero" style="padding-bottom:24px;">
+  <section class="hero hero-compact">
     <div class="wrap">
-      <p class="eyebrow">Contact</p>
-      <h1>Let's talk about your next initiative</h1>
+      <h1>Let us talk about your next initiative</h1>
       <p class="lede">Tell us what you are working on and which practice area it relates to. We reply from info@inteleqsynergy.com.</p>
     </div>
   </section>
 
   <section>
-    <div class="wrap" style="max-width:60ch;">
+    <div class="wrap wrap-form">
       <!-- Formbricks Cloud survey. Confirm a test response notifies info@inteleqsynergy.com. -->
       <iframe
         src="https://app.formbricks.com/s/cmxsy78d735ia01sq31i8zjuk?embed=true"
         title="ISC contact form"
         loading="lazy"
-        style="width:100%;height:640px;border:1px solid var(--line);border-radius:2px;background:#fff;"></iframe>
-      <p style="font-size:0.85rem;color:var(--ink-soft);margin:14px 0 0;">
+        class="form-frame"></iframe>
+      <p class="note">
         We use your name, email and message only to reply to your enquiry. The form is provided by Formbricks.
-        See our <a href="privacy.html" style="color:var(--navy);">privacy notice</a>.
+        See our <a href="privacy.html">privacy notice</a>.
       </p>
 
-      <div class="diamond-rule" style="margin:44px 0;"><i></i></div>
+      <div class="diamond-rule rule-gap"><i></i></div>
 
-      <p style="color:var(--ink-soft);font-size:0.92rem;">
+      <p class="note">
         Prefer email? Reach us directly at
-        <a href="mailto:info@inteleqsynergy.com" style="color:var(--navy);">info@inteleqsynergy.com</a>.
+        <a href="mailto:info@inteleqsynergy.com">info@inteleqsynergy.com</a>.
       </p>
     </div>
   </section>

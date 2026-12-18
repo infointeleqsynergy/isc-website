@@ -36,26 +36,17 @@
 
   <section>
     <div class="wrap" style="max-width:60ch;">
-      <!-- MISSING: real Formspree form ID. Replace YOUR_FORM_ID, then send a test message and confirm it reaches info@inteleqsynergy.com. -->
-      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <div style="margin-bottom:18px;">
-          <label for="name" style="display:block;font-size:0.85rem;margin-bottom:6px;">Name</label>
-          <input id="name" name="name" type="text" required
-                 style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;">
-        </div>
-        <div style="margin-bottom:18px;">
-          <label for="email" style="display:block;font-size:0.85rem;margin-bottom:6px;">Email</label>
-          <input id="email" name="email" type="email" required
-                 style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;">
-        </div>
-        <div style="margin-bottom:24px;">
-          <label for="message" style="display:block;font-size:0.85rem;margin-bottom:6px;">Message</label>
-          <textarea id="message" name="message" rows="5" required
-                    style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;"></textarea>
-        </div>
-        <p style="font-size:0.85rem;color:var(--ink-soft);margin:0 0 18px;">We use your name, email and message only to reply to your enquiry. The form is processed by Formspree. See our <a href="privacy.html" style="color:var(--navy);">privacy notice</a>.</p>
-        <button class="btn btn-primary" type="submit">Send message</button>
-      </form>
+      <!-- MISSING: Formbricks survey link. Replace SURVEY_ID (and the host if self-hosted) in the iframe src below,
+           then send a test response and confirm the notification reaches info@inteleqsynergy.com. -->
+      <iframe
+        src="https://app.formbricks.com/s/SURVEY_ID?embed=true"
+        title="ISC contact form"
+        loading="lazy"
+        style="width:100%;height:640px;border:1px solid var(--line);border-radius:2px;background:#fff;"></iframe>
+      <p style="font-size:0.85rem;color:var(--ink-soft);margin:14px 0 0;">
+        We use your name, email and message only to reply to your enquiry. The form is provided by Formbricks.
+        See our <a href="privacy.html" style="color:var(--navy);">privacy notice</a>.
+      </p>
 
       <div class="diamond-rule" style="margin:44px 0;"><i></i></div>
 

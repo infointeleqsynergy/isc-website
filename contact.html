@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Inteleq Synergy Consulting</title>
+<meta name="description" content="Contact Inteleq Synergy Consulting. Send an enquiry through the form or email info@inteleqsynergy.com.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+</head>
+<body>
+
+<div hx-get="partials/nav.html" hx-trigger="load" hx-swap="outerHTML"></div>
+
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's talk about your next initiative</h1>
+      <p class="lede">Tell us what you are working on and which practice area it relates to. We reply from info@inteleqsynergy.com.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="max-width:60ch;">
+      <!-- MISSING: real Formspree form ID. Replace YOUR_FORM_ID, then send a test message and confirm it reaches info@inteleqsynergy.com. -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div style="margin-bottom:18px;">
+          <label for="name" style="display:block;font-size:0.85rem;margin-bottom:6px;">Name</label>
+          <input id="name" name="name" type="text" required
+                 style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;">
+        </div>
+        <div style="margin-bottom:18px;">
+          <label for="email" style="display:block;font-size:0.85rem;margin-bottom:6px;">Email</label>
+          <input id="email" name="email" type="email" required
+                 style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;">
+        </div>
+        <div style="margin-bottom:24px;">
+          <label for="message" style="display:block;font-size:0.85rem;margin-bottom:6px;">Message</label>
+          <textarea id="message" name="message" rows="5" required
+                    style="width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font-family:inherit;"></textarea>
+        </div>
+        <p style="font-size:0.85rem;color:var(--ink-soft);margin:0 0 18px;">We use your name, email and message only to reply to your enquiry. The form is processed by Formspree. See our <a href="privacy.html" style="color:var(--navy);">privacy notice</a>.</p>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+
+      <div class="diamond-rule" style="margin:44px 0;"><i></i></div>
+
+      <p style="color:var(--ink-soft);font-size:0.92rem;">
+        Prefer email? Reach us directly at
+        <a href="mailto:info@inteleqsynergy.com" style="color:var(--navy);">info@inteleqsynergy.com</a>.
+      </p>
+    </div>
+  </section>
+</main>
+
+<div hx-get="partials/footer.html" hx-trigger="load" hx-swap="outerHTML"></div>
+
+</body>
+</html>

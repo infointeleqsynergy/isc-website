@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inteleq Synergy Consulting | Integrating Intelligence. Empowering Excellence.</title>
+<title>Inteleq Synergy Consulting | Consulting and training in Malaysia</title>
 <meta name="description" content="Inteleq Synergy Consulting (ISC) delivers consulting and CPD-aligned training, designed to be HRD Corp claimable, across engineering, legal & Shariah, IT & cybersecurity, medical & health, quality & compliance, and education & leadership.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -12,14 +12,14 @@
 <meta property="og:site_name" content="Inteleq Synergy Consulting">
 <meta property="og:title" content="Inteleq Synergy Consulting | Integrating Intelligence. Empowering Excellence.">
 <meta property="og:description" content="Inteleq Synergy Consulting (ISC) delivers consulting and CPD-aligned training, designed to be HRD Corp claimable, across engineering, legal & Shariah, IT & cybersecurity, medical & health, quality & compliance, and education & leadership.">
-<meta property="og:url" content="https://infointeleqsynergy.github.io/isc-website/">
-<meta property="og:image" content="https://infointeleqsynergy.github.io/isc-website/assets/og-image.png">
+<meta property="og:url" content="https://inteleqsynergy.com/">
+<meta property="og:image" content="https://inteleqsynergy.com/assets/og-image.png">
 <meta property="og:image:alt" content="Inteleq Synergy Consulting logo. Integrating Intelligence. Empowering Excellence.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1e3a5f">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
 
 <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
@@ -31,17 +31,10 @@
 <main>
   <section class="hero diamond-grid-bg">
     <div class="wrap">
-      <p class="eyebrow">Integrating Intelligence. Empowering Excellence.</p>
-      <h1>Consulting and HRD&nbsp;Corp training across six disciplines, under one roof.</h1>
-      <p class="lede">
-        Inteleq Synergy Consulting partners with Malaysian organisations on
-        engineering R&amp;D, legal &amp; Shariah advisory, cybersecurity, health
-        systems, quality compliance, and leadership development — with
-        CPD-aligned programmes your team can claim through HRD Corp.
-      </p>
+      <h1>Consulting and training in six practices</h1>
+      <p class="lede">Coordinated advice and CPD-aligned training for Malaysian organisations.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="services.html">Explore services</a>
-        <a class="btn btn-ghost" href="contact.html">Talk to us</a>
+        <a class="btn btn-primary" href="contact.html">Talk to us</a>
       </div>
     </div>
   </section>
@@ -51,9 +44,8 @@
   <section id="services">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">What we do</p>
         <h2>Six practices, one integrated advisory</h2>
-        <p>Each tile is a full practice area. Select one to see a short summary — visit the Services page for the complete picture.</p>
+        <p>Open a practice to read a short summary. The <a href="services.html">services page</a> has the full detail.</p>
       </div>
 
       <div class="services-grid">
@@ -62,7 +54,7 @@
           <div class="tile-mark"></div>
           <h3>Engineering &amp; Automotive R&amp;D</h3>
           <p>Product development, testing methodology, and R&amp;D advisory for engineering and automotive teams.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Includes design validation, prototyping strategy, and CPD-aligned technical upskilling.</div>
         </div>
 
@@ -70,7 +62,7 @@
           <div class="tile-mark"></div>
           <h3>Legal &amp; Shariah Consulting</h3>
           <p>Regulatory and Shariah-compliance advisory for conventional and Islamic finance operations.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Covers contract review, Shariah governance frameworks, and compliance training.</div>
         </div>
 
@@ -78,7 +70,7 @@
           <div class="tile-mark"></div>
           <h3>IT &amp; Cybersecurity</h3>
           <p>Security posture assessments, infrastructure advisory, and staff readiness training.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Includes risk assessments, incident-response planning, and cybersecurity awareness programmes.</div>
         </div>
 
@@ -86,7 +78,7 @@
           <div class="tile-mark"></div>
           <h3>Medical &amp; Health Consulting</h3>
           <p>Clinical operations, health-system quality advisory, and continuing-education programmes.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Supports facility accreditation prep and CPD-aligned clinical training.</div>
         </div>
 
@@ -94,7 +86,7 @@
           <div class="tile-mark"></div>
           <h3>Quality &amp; Compliance Systems</h3>
           <p>ISO-aligned quality management systems and audit-readiness advisory.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Includes documentation systems, internal audit training, and process improvement.</div>
         </div>
 
@@ -102,7 +94,7 @@
           <div class="tile-mark"></div>
           <h3>Education &amp; Leadership Development</h3>
           <p>Leadership pipelines, institutional strategy, and CPD-aligned executive programmes.</p>
-          <button class="tile-toggle" onclick="this.nextElementSibling.hidden = !this.nextElementSibling.hidden;">More ↓</button>
+          <button class="tile-toggle" aria-expanded="false" onclick="const d=this.nextElementSibling; d.hidden=!d.hidden; this.setAttribute('aria-expanded', !d.hidden); this.textContent=d.hidden?'Read more':'Show less';">Read more</button>
           <div class="service-detail" hidden>Covers succession planning, facilitation skills, and organisational learning strategy.</div>
         </div>
 
@@ -110,19 +102,10 @@
     </div>
   </section>
 
-  <section class="stats">
-    <div class="wrap">
-      <div class="stat"><b>6</b><span>Practice areas</span></div>
-      <div class="stat"><b>HRD&nbsp;Corp</b><span>Training designed to be claimable</span></div>
-      <div class="stat"><b>CPD</b><span>Aligned programmes</span></div>
-      <div class="stat"><b>MY</b><span>Based in Malaysia</span></div>
-    </div>
-  </section>
-
   <section class="cta">
     <div class="wrap">
       <h2>Ready to bring ISC into your next initiative?</h2>
-      <p>Tell us what you're working on and we'll point you to the right practice area and training pathway.</p>
+      <p>Tell us what you are working on and we will point you to the right practice area and training pathway.</p>
       <a class="btn btn-primary" href="contact.html">Get in touch</a>
     </div>
   </section>

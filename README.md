@@ -15,6 +15,6 @@ Settings > Pages > Deploy from a branch > `main` / root. The owner merges and de
 
 ## Open items
 - MISSING: real form endpoint. Replace `YOUR_FORM_ID` in `contact.html`, then confirm a test message reaches info@inteleqsynergy.com.
-- MISSING: ISC logo, favicon and social preview image (the header uses a CSS diamond mark).
+- Logo, favicon and social preview image are in `assets/`. `og:image` and `og:url` use the project Pages URL; change them when the custom domain goes live.
 - MISSING: approved privacy notice wording (`privacy.html` is a draft).
 - htmx is loaded from unpkg at a pinned version (2.0.4).

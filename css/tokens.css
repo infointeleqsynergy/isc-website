@@ -9,10 +9,10 @@
   --color-ink-2: #3c4a5a;
   --color-muted: #5f6b78;
   --color-rule: #d9d4ca;
-  --color-brand: #1e3a5f;
+  --color-brand: #0e2b4b;
   --color-brand-ink: #fcfbf8;
   --color-accent: #a38b5f;
-  --color-focus: #1e3a5f;
+  --color-focus: #0e2b4b;
 
   --font-display: "Source Serif 4", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
@@ -33,6 +33,7 @@
   --space-10: 40px;
   --space-12: 48px;
   --container: 1180px;
+  --color-brand-soft: #eef1f5;
   --gutter: clamp(20px, 4vw, 48px);
   --space-section: clamp(48px, 8vw, 96px);
   --space-hero: clamp(48px, 9vw, 96px);

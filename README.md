@@ -19,10 +19,23 @@ Settings > Pages > Deploy from a branch > `main` / root. The owner merges and de
 - `css/fonts.css` + `fonts/`: self-hosted Source Serif 4, Inter and IBM Plex Mono. No Google Fonts at runtime.
 - `css/style.css`: layout and components. Uses tokens only.
 
+## Content source
+- Page copy is built from `ISC-Company-Profile.pdf` (owner supplied, 2026): four core principles
+  (Engineering & Automotive R&D; Quality & Compliance Systems; Education & Leadership Development;
+  IT and AI), About, Vision, Mission, the "how the four work together" matrix, the five working steps,
+  the training statement and the company details.
+- The earlier skill file listed six practices. The owner's PDF replaced them; the four principles now
+  match the site.
+
+## Brand
+- Navy `#0e2b4b` (owner instruction), gold `#a38b5f` for accents only, logo grey `#969694` for the mark only.
+- Logos come from the owner's 2026 SVG files, cleaned of their C2PA metadata: `assets/logo.svg`
+  (header), `assets/logo-tagline.svg` (about page and social preview), `assets/logo-mark.svg` and
+  `assets/favicon.svg` (mark only).
+- Footer locality: "Malaysia" only, per owner instruction.
+
 ## Open items
-- Contact form is an embedded Formbricks Cloud survey. MISSING: owner confirmation that a test response notifies info@inteleqsynergy.com.
+- Contact form is an embedded Formbricks Cloud survey. MISSING: owner confirmation that a test response notifies info@inteleqsynergy.com. The survey's welcome copy is still the Formbricks template default and needs rewriting in the Formbricks dashboard.
 - Logo, favicon and social preview image are in `assets/`. `og:image` and `og:url` use https://inteleqsynergy.com (CNAME in the repo root).
 - MISSING: approved privacy notice wording (`privacy.html` is a draft).
 - htmx is loaded from unpkg at a pinned version (2.0.4). Self-host it in `vendor/` before the site depends only on its own domain.
-- Logo files use navy `#0e2b4b`; the tokens use `#1e3a5f`. MISSING: owner confirmation of the single brand navy.
-- Footer previously said "Kuala Lumpur"; changed to "Malaysia" because the city is not in the company facts. MISSING: official locality.

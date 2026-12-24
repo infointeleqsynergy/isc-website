@@ -5,7 +5,8 @@ The locked system. Every Hallmark run reads this first and every page shares it.
 ## System
 - Genre: editorial
 - Theme: custom (vibe: "measured, expert, Malaysian professional firm")
-- Brand source: ISC business card and slide template. Navy and gold, interlocking diamond mark.
+- Brand source: ISC logo files (2026). Navy #0e2b4b, gold tagline, interlocking diamond mark, logo grey #969694 (mark only, never text).
+- Content source: ISC-Company-Profile.pdf (2026). Four core principles.
 
 ## Tokens
 `css/tokens.css` is the source of truth. The roles:
@@ -13,8 +14,8 @@ The locked system. Every Hallmark run reads this first and every page shares it.
 :root {
   --color-paper: #fcfbf8;  --color-paper-2: #f6f4ef;  --color-paper-3: #ebe6dc;
   --color-ink: #1b2430;  --color-ink-2: #3c4a5a;  --color-muted: #5f6b78;  --color-rule: #d9d4ca;
-  --color-brand: #1e3a5f;  --color-brand-ink: #fcfbf8;
-  --color-accent: #a38b5f;  --color-focus: #1e3a5f;
+  --color-brand: #0e2b4b;  --color-brand-ink: #fcfbf8;
+  --color-accent: #a38b5f;  --color-focus: #0e2b4b;
   --font-display: "Source Serif 4", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;

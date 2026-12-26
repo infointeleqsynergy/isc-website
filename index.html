@@ -24,19 +24,32 @@
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
 <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+<script src="js/hero-video.js" defer></script>
 </head>
 <body>
 
 <div hx-get="partials/nav.html" hx-trigger="load" hx-swap="outerHTML"></div>
 
 <main>
-  <section class="hero diamond-grid-bg">
-    <div class="wrap">
-      <h1>Practical consulting and training</h1>
-      <p class="lede">Engineering, quality, leadership and AI: four core principles, one advisory team.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="contact.html">Send a short brief</a>
-        <a class="btn btn-ghost" href="services.html">See what we do</a>
+  <section class="hero hero-video">
+    <div class="hero-video-media" aria-hidden="true">
+      <video class="hero-video-loop" data-hero-video
+             data-desktop="assets/hero-desktop.mp4"
+             data-mobile="assets/hero-mobile.mp4"
+             data-poster-desktop="assets/hero-desktop.webp"
+             data-poster-mobile="assets/hero-mobile.webp"
+             poster="assets/hero-desktop.webp"
+             autoplay muted loop playsinline preload="metadata"
+             aria-hidden="true" tabindex="-1"></video>
+    </div>
+    <div class="wrap hero-video-inner">
+      <div class="hero-copy">
+        <h1>Practical consulting and training</h1>
+        <p class="lede">Engineering, quality, leadership and AI: four core principles, one advisory team.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contact.html">Send a short brief</a>
+          <a class="btn btn-ghost" href="services.html">See what we do</a>
+        </div>
       </div>
     </div>
   </section>
@@ -84,6 +97,27 @@
       <div class="section-head">
         <h2>How the four work together</h2>
         <p>Each area stands on its own, and many business needs draw on more than one.</p>
+      </div>
+      <div class="video-split">
+        <figure class="video-figure">
+          <video controls preload="none" width="1920" height="1080" playsinline poster="assets/four-principles-en.webp"
+                 title="How the four principles work together">
+            <source src="assets/four-principles-en.mp4" type="video/mp4">
+            <track kind="captions" src="assets/four-principles-en.vtt" srclang="en" label="English">
+          </video>
+          <figcaption class="note">60-second film with sound and captions.</figcaption>
+        </figure>
+        <div class="video-copy">
+          <h3>One bracket, four principles</h3>
+          <p>Follow one metal bracket from first sketch to steady production. At each stage one area leads while the other three contribute, so a single product need draws on the whole team.</p>
+          <ul class="ticks">
+            <li>Engineering tests the idea and strengthens weak spots early.</li>
+            <li>Quality makes each check part of everyday work.</li>
+            <li>Supervisors and operators learn what to do and why.</li>
+            <li>Data shows drift early, so the team puts it right.</li>
+          </ul>
+          <p class="lang-note">The film is also available in <a href="ms/index.html#together" hreflang="ms" lang="ms">Bahasa Malaysia</a>.</p>
+        </div>
       </div>
       <div class="table-scroll">
         <table class="data">

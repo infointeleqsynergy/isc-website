@@ -23,6 +23,16 @@ Settings > Pages > Deploy from a branch > `main` / root. The owner merges and de
 - `ms/`: Bahasa Malaysia versions of all five pages (`index`, `services`, `about`,
   `contact`, `privacy`), with `hreflang` alternates on both language versions.
   Malay copy is a first translation and needs a native-speaker review before launch.
+- `js/hero-video.js`: picks the desktop or mobile hero loop for the current screen
+  width; leaves the poster image in place when `prefers-reduced-motion: reduce` is set.
+- `assets/hero-desktop.mp4`, `assets/hero-mobile.mp4` and their `.webp` posters: the
+  15-second silent loop behind the home hero text (master files, including silent
+  copies of the explainer, are kept in the ISC - Assets shared folder).
+- `assets/four-principles-en.mp4` / `-ms.mp4`, matching `.webp` posters and `.vtt`
+  caption tracks: the 60-second explainer beside "How the four work together" on the
+  home page in each language. It uses `preload="none"`, so it only downloads on play.
+  The web copies are compressed (explainer 1280×720, 24 fps) to stay under 2 MB per
+  file; the full-resolution originals remain in the ISC - Assets folder.
 
 ## Content source
 - Page copy is built from `ISC-Company-Profile.pdf` (owner supplied, 2026): four core principles

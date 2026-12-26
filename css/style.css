@@ -182,6 +182,64 @@ h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
 }
 .hero-actions { display: flex; gap: var(--space-4); flex-wrap: wrap; }
 
+/* Home hero: looping background film behind live text */
+.hero-video {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(540px, 42vw, 700px);
+  padding: var(--space-12) 0;
+  overflow: hidden;
+  background: var(--color-brand);
+  color: var(--color-brand-ink);
+}
+.hero-video-media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-brand) url("../assets/hero-desktop.webp") center / cover no-repeat;
+}
+.hero-video-loop {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.hero-video .hero-video-inner { width: 100%; }
+.hero-video .hero-copy { max-width: min(560px, 40vw); }
+.hero-video h1 { color: var(--color-brand-ink); margin-bottom: var(--space-5); }
+.hero-video p.lede { color: var(--color-paper-3); }
+.hero-video .btn-primary { background: var(--color-paper); color: var(--color-brand); }
+.hero-video .btn-primary:hover { background: var(--color-paper-3); }
+.hero-video .btn-primary:active { background: var(--color-rule); }
+.hero-video .btn-ghost {
+  border-color: var(--color-paper);
+  color: var(--color-paper);
+  background: color-mix(in srgb, var(--color-paper) 10%, transparent);
+}
+.hero-video .btn-ghost:hover { background: var(--color-paper); color: var(--color-brand); }
+.hero-video .btn-ghost:active { background: var(--color-paper-3); color: var(--color-brand); }
+.hero-video :focus-visible { outline-color: var(--color-brand-ink); }
+
+@media (max-width: 900px) {
+  .hero-video {
+    align-items: flex-start;
+    min-height: clamp(570px, 160vw, 640px);
+    padding: var(--space-8) 0;
+  }
+  .hero-video-media { background-image: url("../assets/hero-mobile.webp"); }
+  .hero-video-loop { object-position: center 85%; }
+  .hero-video .hero-copy { max-width: 100%; }
+  .hero-video h1 { font-size: 2rem; margin-bottom: var(--space-4); }
+  .hero-video p.lede { font-size: 1rem; line-height: 1.5; margin-bottom: var(--space-6); }
+}
+@media (max-width: 360px) {
+  .hero-video h1 { font-size: 1.75rem; margin-bottom: var(--space-3); }
+  .hero-video p.lede { font-size: 0.9375rem; margin-bottom: var(--space-5); }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -217,6 +275,7 @@ section { padding: var(--space-section) 0; }
   margin: 0 0 var(--space-3);
 }
 .section-head p { color: var(--color-ink-2); font-size: 1.0625rem; margin: 0; }
+.section-head h2, .section-head p { text-wrap: balance; }
 .prose p { color: var(--color-ink-2); }
 .prose h2 { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); margin: var(--space-8) 0 var(--space-2); }
 .prose a, .note a { color: var(--color-brand); }
@@ -351,6 +410,41 @@ section { padding: var(--space-section) 0; }
 }
 .band-split .prose p { margin-bottom: var(--space-4); }
 .band-split .prose p:last-child { margin-bottom: 0; }
+/* Home: explainer film beside the four-principles matrix */
+.video-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: start;
+  margin: 0 0 var(--space-12);
+}
+@media (max-width: 860px) {
+  .video-split { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+}
+.video-figure { margin: 0; }
+.video-figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--color-brand);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-card);
+}
+.video-figure .note { margin-top: var(--space-3); color: var(--color-ink-2); }
+.video-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.2;
+  color: var(--color-ink);
+  margin: 0 0 var(--space-4);
+}
+.video-copy p { color: var(--color-ink-2); font-size: 1.0625rem; margin: 0; max-width: 56ch; }
+.video-copy .ticks { margin-top: var(--space-5); }
+.video-copy .ticks li { text-wrap: pretty; }
+.video-copy .lang-note { margin-top: var(--space-5); font-size: 0.95rem; color: var(--color-muted); }
+.video-copy .lang-note a { color: var(--color-brand); }
+
 .data {
   width: 100%;
   border-collapse: collapse;

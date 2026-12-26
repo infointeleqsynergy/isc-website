@@ -25,19 +25,32 @@
 <link rel="stylesheet" href="../css/fonts.css">
 <link rel="stylesheet" href="../css/style.css">
 <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+<script src="../js/hero-video.js" defer></script>
 </head>
 <body>
 
 <div hx-get="../partials/nav-ms.html" hx-trigger="load" hx-swap="outerHTML"></div>
 
 <main>
-  <section class="hero diamond-grid-bg">
-    <div class="wrap">
-      <h1>Perundingan dan latihan yang praktikal</h1>
-      <p class="lede">Kejuruteraan, kualiti, kepimpinan dan AI: empat prinsip teras, satu pasukan penasihat.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="contact.html">Hantar butiran ringkas</a>
-        <a class="btn btn-ghost" href="services.html">Lihat bidang kami</a>
+  <section class="hero hero-video">
+    <div class="hero-video-media" aria-hidden="true">
+      <video class="hero-video-loop" data-hero-video
+             data-desktop="../assets/hero-desktop.mp4"
+             data-mobile="../assets/hero-mobile.mp4"
+             data-poster-desktop="../assets/hero-desktop.webp"
+             data-poster-mobile="../assets/hero-mobile.webp"
+             poster="../assets/hero-desktop.webp"
+             autoplay muted loop playsinline preload="metadata"
+             aria-hidden="true" tabindex="-1"></video>
+    </div>
+    <div class="wrap hero-video-inner">
+      <div class="hero-copy">
+        <h1>Perundingan dan latihan yang praktikal</h1>
+        <p class="lede">Kejuruteraan, kualiti, kepimpinan dan AI: empat prinsip teras, satu pasukan penasihat.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contact.html">Hantar butiran ringkas</a>
+          <a class="btn btn-ghost" href="services.html">Lihat bidang kami</a>
+        </div>
       </div>
     </div>
   </section>
@@ -83,8 +96,29 @@
   <section class="band" id="together">
     <div class="wrap">
       <div class="section-head">
-        <h2>Bagaimana keempat-empatnya bekerjasama</h2>
+        <h2>Bagaimana keempat&#8209;empatnya bekerjasama</h2>
         <p>Setiap bidang berdiri sendiri, dan banyak keperluan perniagaan memerlukan lebih daripada satu.</p>
+      </div>
+      <div class="video-split">
+        <figure class="video-figure">
+          <video controls preload="none" width="1920" height="1080" playsinline poster="../assets/four-principles-ms.webp"
+                 title="Bagaimana empat prinsip bekerjasama">
+            <source src="../assets/four-principles-ms.mp4" type="video/mp4">
+            <track kind="captions" src="../assets/four-principles-ms.vtt" srclang="ms" label="Bahasa Malaysia">
+          </video>
+          <figcaption class="note">Filem 60 saat dengan bunyi dan sari kata.</figcaption>
+        </figure>
+        <div class="video-copy">
+          <h3>Satu pendakap, empat prinsip</h3>
+          <p>Ikuti satu pendakap logam daripada lakaran pertama hingga pengeluaran yang stabil. Pada setiap peringkat, satu bidang mengetuai sementara tiga yang lain menyumbang, jadi satu keperluan produk melibatkan seluruh pasukan.</p>
+          <ul class="ticks">
+            <li>Kejuruteraan menguji idea dan memperkukuh bahagian lemah lebih awal.</li>
+            <li>Kualiti menjadikan setiap pemeriksaan sebahagian daripada kerja harian.</li>
+            <li>Penyelia dan operator belajar apa yang perlu dilakukan dan mengapa.</li>
+            <li>Data menunjukkan penyimpangan awal, lalu pasukan membetulkannya.</li>
+          </ul>
+          <p class="lang-note">Filem ini juga tersedia dalam <a href="../index.html#together" hreflang="en" lang="en">bahasa Inggeris</a>.</p>
+        </div>
       </div>
       <div class="table-scroll">
         <table class="data">
